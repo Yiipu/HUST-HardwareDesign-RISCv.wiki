@@ -33,7 +33,7 @@
 
 ## 连接 USB 设备
 
-### 安装 USBIPD-WIN 和 USBID
+安装 USBIPD-WIN 和 USBID
 
 **在 Windows 中**
 
