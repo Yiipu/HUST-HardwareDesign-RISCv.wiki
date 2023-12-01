@@ -35,42 +35,42 @@
 
 安装 USBIPD-WIN 和 USBID
 
-**在 Windows 中**
+1. **在 Windows 中**
 
-安装 [USBIPD-WIN](https://github.com/dorssel/usbipd-win/releases)
+   安装 [USBIPD-WIN](https://github.com/dorssel/usbipd-win/releases)
 
-**在 Linux 中**
+2. **在 Linux 中**
 
-执行：
+   执行：
 
-```bash
-sudo apt install linux-tools-generic hwdata
-sudo update-alternatives --install /usr/local/bin/usbip usbip /usr/lib/linux-tools/*-generic/usbip 20
-```
+   ```bash
+   sudo apt install linux-tools-generic hwdata
+   sudo update-alternatives --install /usr/local/bin/usbip usbip /usr/lib/linux-tools/*-generic/usbip 20
+   ```
 
-**在 Windows 中**
+3. **在 Windows 中**
 
-1. 管理员身份打开 PowerShell ，执行：
-	```shell
-	usbipd wsl list
-	```
+   1. 管理员身份打开 PowerShell ，执行：
+		```shell
+		usbipd wsl list
+		```
 
-2. 选择要附加到 WSL 的设备总线 ID，然后执行：
-	```shell
-	usbipd wsl attach --busid <busid> --distribution Ubuntu
-	```
+   2. 选择要附加到 WSL 的设备总线 ID，然后执行：
+		```shell
+		usbipd wsl attach --busid <busid> --distribution Ubuntu
+		```
 
-**在 Linux 中**
+4. **在 Linux 中**
 
-1. 列出连接的 USB 设备：
-	```bash
-	lsusb
-	```
+   1. 列出连接的 USB 设备：
+		```bash
+		lsusb
+		```
 
-2. 物理断开设备，或者使用以下指令：
-	```
-	usbipd wsl detach --busid <busid>
-	```
+   2. 物理断开设备，或者使用以下指令：
+		```
+		usbipd wsl detach --busid <busid>
+		```
 
 ## 使用 PlatfromIO
 
